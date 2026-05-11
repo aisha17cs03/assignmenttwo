@@ -1,0 +1,97 @@
+/* style.scss */
+
+$primary: #580005;
+$light: #b7a1a1;
+$bg: #f1eeee;
+
+@font-face {
+  font-family: "Neue";
+  src: url("Satoshi-Regular.otf");
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:"Neue", sans-serif;
+  background:$bg;
+  color:$primary;
+}
+
+.landing-page{
+  position:relative;
+  min-height:100vh;
+  padding:30px 0;
+}
+
+.hero-container{
+  width:78%;
+  margin:auto;
+
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+.title-block{
+
+  text-align:center;
+
+  .main-title{
+    font-size:72px;
+    font-weight:700;
+  }
+
+  .fade-title{
+    color:$light;
+    font-size:72px;
+  }
+
+  .title-row{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:18px;
+
+    img{
+      width:85px;
+    }
+  }
+}
+
+.gallery-row{
+  margin-top:35px;
+
+  display:flex;
+  gap:24px;
+
+  .image-card{
+    width:250px;
+    height:290px;
+    border-radius:20px;
+    overflow:hidden;
+    position:relative;
+
+    img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+    }
+  }
+}
+
+.bottom-banner{
+  margin-top:100px;
+  text-align:center;
+
+  h2{
+    font-size:70px;
+  }
+
+  .light-tone{
+    color:$light;
+  }
+}
